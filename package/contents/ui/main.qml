@@ -7,10 +7,10 @@ import org.kde.kwin as KWin
 KWin.TabBoxSwitcher {
     id: tabBox
 
-    readonly property color bgColor: "#F7060F16"
-    readonly property color surfaceColor: "#0B1920"
+    readonly property color bgColor: "#B3060F16"
+    readonly property color surfaceColor: "#990B1920"
     readonly property color activeColor: "#123039"
-    readonly property color borderColor: "#193A43"
+    readonly property color borderColor: "#55193A43"
     readonly property color accent: "#25D8DF"
     readonly property color crimson: "#FF3344"
     readonly property color green: "#39E6A1"
@@ -35,6 +35,7 @@ KWin.TabBoxSwitcher {
         id: dialog
 
         location: PlasmaCore.Types.Floating
+        backgroundHints: PlasmaCore.Types.NoBackground
         visible: tabBox.visible
         flags: Qt.X11BypassWindowManagerHint
         x: tabBox.screenGeometry.x + (tabBox.screenGeometry.width - mainItem.width) / 2
@@ -227,7 +228,7 @@ KWin.TabBoxSwitcher {
                             anchors.right: parent.right
                             anchors.bottom: parent.bottom
                             height: 28
-                            color: "#EB060F16"
+                            color: "#F2060F16"
                             visible: windowList.currentItem !== null
 
                             Text {
