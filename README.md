@@ -1,4 +1,5 @@
 # IR-MB // Task Switcher
+n![IR-MB Task Switcher Preview](screenshots/preview.png)
 
 A lightweight, cyber-minimal **KDE Plasma 6** KWin Task Switcher (Alt+Tab) styled for **IR-MB // RED PROTOCOL**.
 
